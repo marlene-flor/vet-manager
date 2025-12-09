@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy       # ORM (Manejo de DB)
+psycopg2-binary  # Driver de Postgres
+pydantic
+python-jose[cryptography] # Para Tokens JWT
+passlib[bcrypt]  # Para encriptar contraseñas
+python-multipart # Para login (form data)

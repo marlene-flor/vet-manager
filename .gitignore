@@ -1,0 +1,35 @@
+# --- GENERAL ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+.env
+.env.*
+!.env.example
+
+# --- PYTHON (Backend) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+backend/coverage/
+backend/.coverage
+
+# --- NODE / REACT (Frontend) ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- DOCKER ---
+postgres_data/
+pgadmin_data/
